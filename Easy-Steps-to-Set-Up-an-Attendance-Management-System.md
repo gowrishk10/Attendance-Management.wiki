@@ -21,7 +21,7 @@ Various industries greatly benefit from an Attendance Management System, includi
 ## Steps to Set Up an Attendance Management System
 * Identify Your Needs: Determine essential features, such as leave tracking, overtime calculations, and reporting.
 * Choose the Right Software: Look for a reliable [attendance management software](https://kredily.com/attendance-management-system/) that fits your budget and requirements. Consider [attendance management system free](https://kredily.com/attendance-management-system/) options if you’re a small business.
-* Train Your Team: Ensure that employees understand how to use the [nline attendance management system](https://kredily.com/attendance-management-system/) effectively to minimize resistance to change.
+* Train Your Team: Ensure that employees understand how to use the [Online attendance management system](https://kredily.com/attendance-management-system/) effectively to minimize resistance to change.
 * Implement and Monitor: Roll out the system and continuously monitor its performance to ensure it meets your expectations and improves HR efficiency.
 
 
